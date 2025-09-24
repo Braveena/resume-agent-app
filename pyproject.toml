@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "resume-agent-app"
+version = "0.1.0"
+description = "Agentic CV Assessor with LLM"
+authors = ["Braveena <braveena@gmail.com>"]
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = ">=3.12,<4.0"
+fastapi = "^0.110"
+uvicorn = "^0.30"
+langchain = "^0.3"
+langchain-openai = "^0.2"
+pymupdf = "^1.24"     # for PDF parsing
+python-docx = "^1.1"  # for docx parsing
+pydantic = "^2.9"
+python-dotenv = "^1.1.1"
+python-multipart = "^0.0.20"
+streamlit = "^1.49.1"
+nest-asyncio = "^1.6.0"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.0"
+isort = "^5.13"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
